@@ -1,0 +1,27 @@
+# Ceinture haptique pour personnes malvoyantes
+
+Projet de Fin d’Études 
+
+## Description
+Ce projet consiste à concevoir une ceinture haptique basée sur un ESP32 permettant
+la détection d’obstacles à l’aide de capteurs de distance et le guidage de l’utilisateur
+par vibrations directionnelles.
+
+## Fonctionnalités
+- Détection d’obstacles (gauche / centre / droite)
+- Retour haptique progressif (vibrations)
+- Alerte sonore en zone de danger
+- Bouton SOS (prévu pour extension BLE/SMS)
+
+## Plateforme matérielle
+- ESP32-C3 Super Mini
+- Capteurs de distance (HC-SR04 / ToF)
+- L293D (commande moteurs)
+- Moteurs de vibration
+- Buzzer, bouton SOS
+
+## Code
+Le code source principal est disponible dans le fichier `.ino`.
+
+## Année
+2025–2026
